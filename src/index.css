@@ -30,3 +30,8 @@
 /* Compact bilingual control in the upper-right corner. */
 .header-actions{display:flex;align-items:center;gap:23px}.language-toggle{min-width:42px;padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:10px;line-height:1;cursor:pointer}.language-toggle:hover{border-color:#aeb6a9;color:var(--ink)}
 @media(max-width:600px){.header-actions{gap:7px}.language-toggle{min-width:38px;padding:7px 9px;font-size:9px}}
+
+@media (601px <= width <= 740px) {
+  .site-header, .header-actions { gap: 12px; }
+  .navigation { gap: 12px; }
+}
