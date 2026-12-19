@@ -15,7 +15,7 @@ function PageEffects() {
       : pathname.startsWith('/about')
         ? (language === 'zh' ? '关于我 | Danwei Yao' : 'About | Danwei Yao')
         : pathname.startsWith('/journal')
-          ? (language === 'zh' ? '写作 | Danwei Yao' : 'Writing | Danwei Yao')
+          ? (/^\/journal\/cuowei\/?$/.test(pathname) ? '错位 | Danwei Yao' : (language === 'zh' ? '写作 | Danwei Yao' : 'Writing | Danwei Yao'))
           : (language === 'zh' ? 'Danwei Yao | 生命科学人工智能' : 'Danwei Yao | AI for Life Science');
     if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
     else window.scrollTo(0, 0);
@@ -32,6 +32,7 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/photography" element={<Photography />} />
           <Route path="/journal" element={<Journal />} />
+          <Route path="/journal/cuowei" element={<Journal />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
