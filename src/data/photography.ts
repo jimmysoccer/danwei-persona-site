@@ -35,6 +35,27 @@ export const photographyCollections: PhotographyCollection[] = [
     description: 'Through windows, over hills, and toward the Pacific.',
     photos: numberedPhotos('san-francisco', 23, 'A photograph made in San Francisco'),
   },
+  {
+    slug: 'dear-san-francisco',
+    title: 'Dear San Francisco',
+    place: 'San Francisco',
+    year: '2026',
+    description: 'The last sun on the grass, the train after dark, and all the little lights I miss when I’m away.',
+    photos: [
+      'People on a grassy hillside in late-afternoon sun, with the city skyline beyond',
+      'Two people at a sidewalk counter beneath string lights',
+      'Warm apartment windows beneath a mauve evening sky',
+      'A warmly lit bookstore seen through its glass entrance',
+      'Outdoor diners beneath red awnings on a North Beach corner',
+      'Neon storefronts beneath overhead wires at blue hour',
+      'A Muni train with lit windows passing beneath a streetlamp',
+      'Amber streetlights and houses stretching toward the bay',
+      'City lights seen from a dark hillside beneath a deep blue sky',
+    ].map((alt, index) => ({
+      src: `/photography/dear-san-francisco/frame-${String(index + 1).padStart(2, '0')}.jpg`,
+      alt,
+    })),
+  },
 ];
 
 export const photographyWebsite: string = '';

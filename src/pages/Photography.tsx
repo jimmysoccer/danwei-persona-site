@@ -7,6 +7,11 @@ import { useLanguage } from '../i18n/LanguageContext';
 const collectionTranslations = {
   'japan-2026': { title: '东京时刻', place: '日本', description: '列车、路口、窗景，以及穿行于城市时安静的节奏。' },
   'san-francisco': { title: '向西的光', place: '旧金山', description: '穿过窗户，越过山丘，一路向太平洋。' },
+  'dear-san-francisco': {
+    title: '亲爱的旧金山',
+    place: '旧金山',
+    description: '草地上最后一抹阳光、入夜后的电车，还有离开后总会想起的点点灯火。',
+  },
 };
 
 export default function Photography() {
