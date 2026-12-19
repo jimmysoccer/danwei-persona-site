@@ -16,7 +16,7 @@ export default function Header() {
         <a href="/#research" onClick={() => setOpen(false)}>{zh ? '研究' : 'Research'}</a>
         <a href="/#work" onClick={() => setOpen(false)}>{zh ? '项目' : 'Work'}</a>
         <Link to="/photography" aria-current={pathname.startsWith('/photography') ? 'page' : undefined} onClick={() => setOpen(false)}>{zh ? '摄影' : 'Photography'}</Link>
-        <Link to="/journal" aria-current={pathname.startsWith('/journal') ? 'page' : undefined} onClick={() => setOpen(false)}>{zh ? '手记' : 'Journal'}</Link>
+        <Link to="/journal" aria-current={pathname.startsWith('/journal') ? 'page' : undefined} onClick={() => setOpen(false)}>{zh ? '写作' : 'Writing'}</Link>
         <a href="mailto:dyao8@emory.edu" onClick={() => setOpen(false)}>{zh ? '邮件' : 'Email'} <ArrowUpRight size={14}/></a>
       </nav>
       <button className="language-toggle" type="button" onClick={toggleLanguage} aria-label={zh ? 'Switch to English' : '切换至中文'}>{zh ? 'EN' : '中文'}</button>

@@ -11,9 +11,9 @@ await writeFile('dist/about/index.html', html.replaceAll('Danwei Yao | AI for Li
 await copyFile('dist/index.html', 'dist/404.html');
 await writeFile(
   'dist/journal/index.html',
-  html.replaceAll('Danwei Yao | AI for Life Science', 'Journal | Danwei Yao')
+  html.replaceAll('Danwei Yao | AI for Life Science', 'Writing | Danwei Yao')
     .replaceAll(
       'Danwei Yao develops multimodal foundation models connecting human genetics, electronic health records, and biomedical data, alongside agentic AI for science.',
-      'Personal notes and short fiction in Chinese by Danwei Yao.',
+      'Selected writings by Danwei Yao, including short stories and personal reflections, mostly in Chinese.',
     ),
 );

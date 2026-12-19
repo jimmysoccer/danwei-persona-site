@@ -15,7 +15,7 @@ function PageEffects() {
       : pathname.startsWith('/about')
         ? (language === 'zh' ? '关于我 | Danwei Yao' : 'About | Danwei Yao')
         : pathname.startsWith('/journal')
-          ? (language === 'zh' ? '手记 | Danwei Yao' : 'Journal | Danwei Yao')
+          ? (language === 'zh' ? '写作 | Danwei Yao' : 'Writing | Danwei Yao')
           : (language === 'zh' ? 'Danwei Yao | 生命科学人工智能' : 'Danwei Yao | AI for Life Science');
     if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
     else window.scrollTo(0, 0);

@@ -13,10 +13,10 @@ export default function Journal() {
       <Header />
       <main id="main" className="journal">
         <header className="journal-masthead">
-          <h1>{zh ? '手记' : 'Journal'}</h1>
+          <h1>{zh ? '写作' : 'Writing'}</h1>
           <p>{zh
-            ? '闲下来就写几句。有时是日记，有时是用中文写的短篇小说。'
-            : 'I write a little in my spare time. Sometimes it’s a journal entry, sometimes it’s a short story in Chinese.'}</p>
+            ? '闲暇时，我喜欢写短篇小说，也喜欢写写生活和身边的世界，大多用中文。这里收录了我选出来的一些作品。'
+            : 'In my free time, I enjoy writing short stories and reflecting on life and the world around me (mostly in Chinese). This is a collection of selected writings.'}</p>
         </header>
         <section className="journal-contents">
           <h2>{zh ? '目录' : 'Contents'}</h2>
